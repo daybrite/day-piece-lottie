@@ -78,7 +78,7 @@ day-mock = "0.*"
 [package.metadata.day.android]
 java = ["src/DayLottie.java"]
 # Airbnb's Lottie for Android (on mavenCentral): the native animation renderer.
-gradle-dependencies = ["com.airbnb.android:lottie:6.6.0"]
+gradle-dependencies = ["com.airbnb.android:lottie:6.7.1"]
 
 # --- iOS backend contribution ---
 # `day build` (ios-uikit) reads this from `cargo metadata`, generates a local SwiftPM package that
